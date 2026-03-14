@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube UI</title>
+    
+</body>
+</html>
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar{
+    display:flex;
+    align-items:center;
+    padding:10px 20px;
+    border-bottom:1px solid #ddd;
+}
+
+.logo{
+    color:#ff0000;
+    font-size:22px;
+    font-weight:bold;
+    margin-right:20px;
+}
+
+.search{
+    flex:1;
+}
+
+.search input{
+    width:60%;
+    padding:8px 15px;
+    border:1px solid #ccc;
+    border-radius:20px;
+}
+
+/* Layout */
+.main{
+    display:flex;
+}
+
+/* Sidebar */
+.sidebar{
+    width:230px;
+    height:100vh;
+    border-right:1px solid #ddd;
+    padding-top:15px;
+}
+
+.menu{
+    padding:12px 20px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    cursor:pointer;
+}
+
+.menu:hover{
+    background:#f2f2f2;
+}
+
+hr{
+    border:none;
+    border-top:1px solid #eee;
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo">YouTube</div>
+    <div class="search">
+        <input type="text" placeholder="Search">
+    </div>
+</div>
+
+<div class="main">
+
+<div class="sidebar">
+    <div class="menu"><i class="fas fa-home"></i> Home</div>
+    <div class="menu"><i class="fas fa-fire"></i> Trending</div>
+    <div class="menu"><i class="fas fa-play"></i> Subscriptions</div>
+
+    <hr>
+
+    <div class="menu"><i class="fas fa-book"></i> Library</div>
+    <div class="menu"><i class="fas fa-clock"></i> History</div>
+    <div class="menu"><i class="fas fa-video"></i> Your Videos</div>
+    <div class="menu"><i class="fas fa-hourglass-half"></i> Watch Later</div>
+    <div class="menu"><i class="fas fa-thumbs-up"></i> Liked Videos</div>
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTok Login</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: grey;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .login-box {
+            background-color: white;
+            padding: 40px;
+            width: 320px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(255, 0, 80, 0.5);
+        }
+
+        .logo {
+            color: #fff;
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .logo span {
+            color: #ff0050;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+            outline: none;
+            background-color:antiquewhite;
+            color: black;
+            font-size: 14px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 25px;
+            background-color: #ff0050;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #e60045;
+        }
+
+        .signup {
+            color: #aaa;
+            font-size: 14px;
+            margin-top: 15px;
+        }
+
+        .signup a {
+            color: #ff0050;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-box">
+        <div class="logo"><span>TikTok</span></div>
+        <input type="text" placeholder="Email or Username">
+        <input type="password" placeholder="Password">
+        <button>Log In</button>
+        <div class="signup">
+            Don’t have an account? <a href="#">Sign up</a>
+        </div>
+    </div>
+
+</body>
+</html>

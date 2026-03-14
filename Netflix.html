@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background-color: #141414;
+            color: white;
+        }
+
+        /* Navigation */
+        nav{
+            width:100%;
+            padding: 20px 50px;
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top:0;
+            z-index: 100;
+        }
+
+        nav .logo{
+            font-size: 30px;
+            font-weight: bold;
+            color:#e50914;
+        }
+
+        nav ul{
+            list-style: none;
+            display:flex;
+            gap:20px;
+        }
+
+        nav ul li a{
+            text-decoration: none;
+            color:white;
+            font-size:16px;
+        }
+
+        nav ul li a:hover{
+            color:#e50914;
+        }
+
+        nav button{
+            padding:8px 20px;
+            background:#e50914;
+            border:none;
+            border-radius:3px;
+            color:white;
+            font-weight:bold;
+            cursor:pointer;
+        }
+
+        nav button:hover{
+            background:#f6121d;
+        }
+
+        /* Hero Section */
+        .hero{
+            width:100%;
+            height: 100vh;
+            background: url('https://assets.nflxext.com/ffe/siteui/vlv3/9b8f0f90-7b5e-4e28-bc1d-2f7f2c9d0a3f/6b5c3e4e-3e1f-4f8e-9a5e-8e6d7f8c9b0e/PK-en-20240108-popsignuptwoweeks-perspective_alpha_website_large.jpg') no-repeat center center/cover;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            flex-direction: column;
+        }
+
+        .hero h1{
+            font-size: 60px;
+            font-weight:bold;
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            font-size:24px;
+            margin-bottom:30px;
+        }
+
+        .hero input{
+            padding:15px;
+            width:300px;
+            max-width: 80%;
+            border:none;
+            border-radius:3px;
+            margin-right:10px;
+        }
+
+        .hero button{
+            padding:15px 25px;
+            border:none;
+            border-radius:3px;
+            background:#e50914;
+            color:white;
+            font-weight:bold;
+            cursor:pointer;
+        }
+
+        /* Features Section */
+        .features{
+            padding:80px 50px;
+            display:flex;
+            flex-direction: column;
+            gap:50px;
+            background:black;
+        }
+
+        .feature{
+            display:flex;
+            align-items:center;
+            justify-content: space-between;
+            gap:20px;
+        }
+
+        .feature img{
+            width:50%;
+            border-radius:5px;
+        }
+
+        .feature-text{
+            width:50%;
+        }
+
+        .feature-text h2{
+            font-size:36px;
+            margin-bottom:20px;
+        }
+
+        .feature-text p{
+            font-size:18px;
+            color:#b3b3b3;
+        }
+
+        /* Footer */
+        footer{
+            background:#000;
+            color:#737373;
+            padding:50px;
+            text-align:center;
+        }
+
+        footer a{
+            color:#737373;
+            text-decoration:none;
+        }
+
+        footer a:hover{
+            color:white;
+        }
+
+        /* Responsive */
+        @media(max-width:900px){
+            .feature{
+                flex-direction: column-reverse;
+                text-align:center;
+            }
+            .feature img, .feature-text{
+                width:100%;
+            }
+
+            .hero h1{
+                font-size:40px;
+            }
+
+            .hero p{
+                font-size:18px;
+            }
+
+            .hero input{
+                margin-bottom:10px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">NETFLIX</div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">TV Shows</a></li>
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">New & Popular</a></li>
+            <li><a href="#">My List</a></li>
+        </ul>
+        <button>Sign In</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Unlimited movies, TV shows, and more.</h1>
+        <p>Watch anywhere. Cancel anytime.</p>
+        <div>
+            <input type="text" placeholder="Email address">
+            <button>Get Started ></button>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+
+        <div class="feature">
+            <div class="feature-text">
+                <h2>Enjoy on your TV.</h2>
+                <p>Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV, Blu-ray players, and more.</p>
+            </div>
+            <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/tv.png" alt="">
+        </div>
+
+        <div class="feature">
+            <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/mobile-0819.jpg" alt="">
+            <div class="feature-text">
+                <h2>Download your shows to watch offline.</h2>
+                <p>Save your favorites easily and always have something to watch.</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <div class="feature-text">
+                <h2>Watch everywhere.</h2>
+                <p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV without paying more.</p>
+            </div>
+            <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/device-pile.png" alt="">
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Questions? Call 000-800-040-1843</p>
+        <p><a href="#">FAQ</a> | <a href="#">Help Center</a> | <a href="#">Terms of Use</a> | <a href="#">Privacy</a></p>
+        <p>Netflix Clone Project</p>
+    </footer>
+
+</body>
+</html>
